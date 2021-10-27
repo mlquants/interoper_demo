@@ -18,6 +18,6 @@ config :interoper_demo,
 
 config :interoper_demo, :flags,
   persist: true,
-  only_gather: false
+  only_gather: true
 
 import_config "#{Mix.env()}.exs"
