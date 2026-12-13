@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="medio" type="mix">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/_build/dev/lib/medio/ebin" />
+      <root url="file://$PROJECT_DIR$/_build/dev/lib/medio/ebin" />
+      <root url="file://$PROJECT_DIR$/_build/dev/lib/medio/ebin" />
+      <root url="file://$PROJECT_DIR$/_build/dev/lib/medio/ebin" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/deps/medio/lib" />
+      <root url="file://$PROJECT_DIR$/deps/medio/lib" />
+    </SOURCES>
+  </library>
+</component>

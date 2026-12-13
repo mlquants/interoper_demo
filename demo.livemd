@@ -20,7 +20,7 @@ and
 
 Paste the results of the commands as inputs below:
 
-<!-- livebook:{"livebook_object":"cell_input","name":"Node","reactive":true,"type":"text","value":"demo@mjolnir"} -->
+<!-- livebook:{"livebook_object":"cell_input","name":"Node","reactive":true,"type":"text","value":"demo@Anton"} -->
 
 <!-- livebook:{"livebook_object":"cell_input","name":"Cookie","reactive":true,"type":"text","value":"DEMO"} -->
 
